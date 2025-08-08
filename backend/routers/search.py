@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException, status, Depends, Query
 from typing import List, Optional
-from ..models import SearchResult
-from ..auth import get_current_active_user
-from ..database import database
+from models import SearchResult
+from auth import get_current_active_user
+from database import database
 import logging
 
 logger = logging.getLogger(__name__)
