@@ -5,8 +5,8 @@ from passlib.context import CryptContext
 from fastapi import HTTPException, Depends, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import os
-from .database import database
-from .models import User, UserResponse
+from database import database
+from models import User, UserResponse
 import logging
 
 logger = logging.getLogger(__name__)
