@@ -1,8 +1,8 @@
 from fastapi import APIRouter, HTTPException, status, Depends, Query
 from typing import List, Optional
-from ..models import ChannelResponse
-from ..auth import get_current_active_user
-from ..database import database
+from models import ChannelResponse
+from auth import get_current_active_user
+from database import database
 from bson import ObjectId
 from datetime import datetime
 import logging
