@@ -1,15 +1,15 @@
 from fastapi import APIRouter, HTTPException, status, Depends
 from fastapi.security import HTTPAuthorizationCredentials
 from datetime import datetime, timedelta
-from ..models import UserCreate, UserLogin, UserResponse, User
-from ..auth import (
+from models import UserCreate, UserLogin, UserResponse, User
+from auth import (
     authenticate_user, 
     create_access_token, 
     get_password_hash, 
     get_current_active_user,
     user_to_response
 )
-from ..database import database
+from database import database
 from bson import ObjectId
 import logging
 
