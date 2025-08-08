@@ -1,8 +1,22 @@
 import asyncio
-from datetime import datetime
+from datetime import datetime, timedelta
 from bson import ObjectId
-from .database import database
-from .auth import get_password_hash
+import os
+import sys
+from pathlib import Path
+
+# Add backend path for imports
+backend_dir = Path(__file__).parent
+if str(backend_dir) not in sys.path:
+    sys.path.insert(0, str(backend_dir))
+
+try:
+    from database import database
+    from auth import get_password_hash
+except ImportError:
+    from .database import database
+    from .auth import get_password_hash
+
 import logging
 
 logger = logging.getLogger(__name__)
