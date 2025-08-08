@@ -7,8 +7,8 @@ from dotenv import load_dotenv
 import os
 
 # Import database and routers
-from .database import database
-from .routers import auth, videos, categories, channels, user, search
+from database import database
+from routers import auth, videos, categories, channels, user, search
 
 # Load environment variables
 ROOT_DIR = Path(__file__).parent
